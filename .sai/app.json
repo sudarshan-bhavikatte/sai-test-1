@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "stack_id": "react-vite",
+  "services": [
+    {
+      "name": "web",
+      "dir": ".",
+      "profile": "react-vite",
+      "runtime": "node@22",
+      "dev": "pnpm exec vite --host $HOST --port $PORT --strictPort",
+      "health": { "http": "/" },
+      "env": ["VITE_API_URL"],
+      "preview": true
+    }
+  ]
+}
