@@ -2,7 +2,7 @@
 
 Resume notes written at each checkpoint. Status, evidence and versions live on the platform, not here.
 
-Last checkpoint: Build and verify self-contained local to-do list (2026-12-10T08:20:35Z)
+Last checkpoint: Keep generated browser test results out of source control (2026-12-10T08:20:55Z)
 
 ## Checklist (revision 7)
 
@@ -17,3 +17,4 @@ Last checkpoint: Build and verify self-contained local to-do list (2026-12-10T08
 
 - 2026-12-10T08:08:26Z chore: scaffold the app from the react-vite template
 - 2026-12-10T08:20:35Z Build and verify self-contained local to-do list
+- 2026-12-10T08:20:55Z Keep generated browser test results out of source control
